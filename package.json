@@ -1,0 +1,54 @@
+{
+  "name": "@acjlabs/google-taxonomy-verify",
+  "version": "0.1.0",
+  "description": "Zero-dependency Google Product Taxonomy data + verification helpers \u2014 catch an LLM classifier fabricating a plausible-but-wrong taxonomy ID before you trust it.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "rm -rf dist && tsc -p tsconfig.build.json",
+    "test": "bun test",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "7.0.2"
+  },
+  "keywords": [
+    "google",
+    "product-taxonomy",
+    "google-shopping",
+    "category",
+    "taxonomy",
+    "llm",
+    "hallucination",
+    "validation"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/acjlabs/google-taxonomy-verify.git"
+  },
+  "homepage": "https://github.com/acjlabs/google-taxonomy-verify#readme",
+  "bugs": {
+    "url": "https://github.com/acjlabs/google-taxonomy-verify/issues"
+  },
+  "author": {
+    "name": "ACJ Labs",
+    "email": "contact@acjlabs.com",
+    "url": "https://acjlabs.com"
+  }
+}
